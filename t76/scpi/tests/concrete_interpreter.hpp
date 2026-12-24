@@ -1,7 +1,7 @@
 /**
  * @file concrete_interpreter.hpp
  * @brief Test concrete implementation of the SCPI interpreter.
- * @copyright Copyright (c) 2025 MTA, Inc.
+ * @copyright Copyright (c) 2025 Uncommon Devices Inc.
  * 
  */
 

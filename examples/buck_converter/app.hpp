@@ -1,7 +1,7 @@
 /**
  * @file app.hpp
  * @brief Buck converter application class header file
- * @copyright Copyright (c) 2025 MTA, Inc.
+ * @copyright Copyright (c) 2025 Uncommon Devices Inc.
  * 
  * This file contains the declaration of the App class which implements
  * a buck converter control application with SCPI command interface.

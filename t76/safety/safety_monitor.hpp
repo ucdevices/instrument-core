@@ -1,6 +1,6 @@
 /**
  * @file safety_monitor.hpp
- * @copyright Copyright (c) 2025 MTA, Inc.
+ * @copyright Copyright (c) 2025 Uncommon Devices Inc.
  * 
  * Safety Monitor - Handles persistent fault detection and reporting
  * 

@@ -1,7 +1,7 @@
 /**
  * @file trie.hpp
  * @brief Trie data structure for SCPI interpreter.
- * @copyright Copyright (c) 2025 MTA, Inc.
+ * @copyright Copyright (c) 2025 Uncommon Devices Inc.
  * 
  * This file defines the TrieNode structure used in the SCPI interpreter.
  * A trie node represents a single character in a SCPI command and contains

@@ -1,6 +1,6 @@
 /**
  * @file safety_private.hpp
- * @copyright Copyright (c) 2025 MTA, Inc.
+ * @copyright Copyright (c) 2025 Uncommon Devices Inc.
  * 
  * Private internal definitions and structures for the safety system.
  * 

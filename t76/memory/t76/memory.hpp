@@ -1,6 +1,6 @@
 /**
  * @file memory.hpp
- * @copyright Copyright (c) 2025 MTA, Inc.
+ * @copyright Copyright (c) 2025 Uncommon Devices Inc.
  * 
  * This file provides custom memory management functions for the RP2350 platform using FreeRTOS.
  * It overrides the global new and delete operators to use FreeRTOS's pvPortMalloc and

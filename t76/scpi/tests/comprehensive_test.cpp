@@ -1,7 +1,7 @@
 /**
  * @file comprehensive_test.cpp
  * @brief Comprehensive test program for SCPI interpreter functionality.
- * @copyright Copyright (c) 2025 MTA, Inc.
+ * @copyright Copyright (c) 2025 Uncommon Devices Inc.
  * 
  */
 

@@ -1,7 +1,7 @@
 """
 @file: trie_generator.py
 @brief: Generates a trie data structure for SCPI commands from a YAML definition.
-@copyright: Copyright (c) 2025 MTA, Inc.
+@copyright: Copyright (c) 2025 Uncommon Devices Inc.
 
 This script reads a YAML file containing the definitions of an arbitrary number of
 SCPI commands and outputs a C++ file containing a trie data structure that can be 

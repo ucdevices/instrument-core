@@ -1,4 +1,4 @@
-# Copyright (c) 2025 MTA, Inc.
+# Copyright (c) 2025 Uncommon Devices Inc.
 #
 # This file defines all the SCPI commands recognized by the interpreter.
 # It should generally include both standard SCPI commands like those prescribed by

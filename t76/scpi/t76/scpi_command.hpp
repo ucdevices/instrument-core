@@ -1,7 +1,7 @@
 /**
  * @file command.hpp
  * @brief Command structure for SCPI interpreter.
- * @copyright Copyright (c) 2025 MTA, Inc.
+ * @copyright Copyright (c) 2025 Uncommon Devices Inc.
  * 
  * A command definition consists of a handler that is called when the command
  * is executed, the number of parameters expected for the command, and a pointer

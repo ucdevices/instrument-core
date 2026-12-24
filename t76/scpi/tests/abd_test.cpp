@@ -1,7 +1,7 @@
 /**
  * @file abd_test.cpp
  * @brief Simple test program for ABD (Arbitrary Data Block) functionality.
- * @copyright Copyright (c) 2025 MTA, Inc.
+ * @copyright Copyright (c) 2025 Uncommon Devices Inc.
  * 
  */
 

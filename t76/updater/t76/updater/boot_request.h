@@ -1,6 +1,6 @@
 /**
  * @file boot_request.h
- * @copyright Copyright (c) 2026 MTA, Inc.
+ * @copyright Copyright (c) 2026 Uncommon Devices Inc.
  *
  * Shared retained-boot and WinUSB updater protocol constants.
  */

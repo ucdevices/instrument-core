@@ -1,7 +1,7 @@
 /**
  * @file main.cpp
  * @brief Main application entry point file
- * @copyright Copyright (c) 2025 MTA, Inc.
+ * @copyright Copyright (c) 2025 Uncommon Devices Inc.
  * 
  */
 
