@@ -1,6 +1,6 @@
 /**
  * @file stage3_bootloader.c
- * @copyright Copyright (c) 2026 MTA, Inc.
+ * @copyright Copyright (c) 2026 Uncommon Devices Inc.
  *
  * Resident instrument-core updater bootloader. It either jumps to the
  * application image or enumerates as a WinUSB updater and accepts
@@ -34,7 +34,7 @@
 #define T76_IC_USB_PRODUCT_ID 0x000A
 #endif
 #ifndef T76_IC_USB_MANUFACTURER_STRING
-#define T76_IC_USB_MANUFACTURER_STRING "MTA Inc."
+#define T76_IC_USB_MANUFACTURER_STRING "Uncommon Devices Inc."
 #endif
 #ifndef T76_IC_USB_PRODUCT_STRING
 #define T76_IC_USB_PRODUCT_STRING "Dr. PD"
