@@ -1,7 +1,7 @@
 /**
  * @file abd_size_limit_test.cpp
  * @brief Comprehensive test program for ABD size limit compliance and deviance.
- * @copyright Copyright (c) 2025 MTA, Inc.
+ * @copyright Copyright (c) 2025 Uncommon Devices Inc.
  * 
  */
 

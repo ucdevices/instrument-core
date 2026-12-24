@@ -1,6 +1,6 @@
 /**
  * @file safety.cpp
- * @copyright Copyright (c) 2025 MTA, Inc.
+ * @copyright Copyright (c) 2025 Uncommon Devices Inc.
  * 
  * Implementation of comprehensive fault handling for the RP2350 platform.
  * Optimized for minimal stack usage and static-only memory allocation.

@@ -1,7 +1,7 @@
 /**
  * @file stream.hpp
  * @brief Concrete stream implementation for testing SCPI commands.
- * @copyright Copyright (c) 2025 MTA, Inc.
+ * @copyright Copyright (c) 2025 Uncommon Devices Inc.
  * 
  */
 

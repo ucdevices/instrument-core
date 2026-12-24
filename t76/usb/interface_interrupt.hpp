@@ -1,7 +1,7 @@
 /**
  * @file interface_interrupt.hpp
  * @brief TinyUSB interrupt communications patch
- * @copyright Copyright (c) 2025 MTA, Inc.
+ * @copyright Copyright (c) 2025 Uncommon Devices Inc.
  * 
  * These structures are required to fix an issue that prevents interrupt data requests
  * from being sent out. See https://github.com/hathach/tinyusb/issues/2735

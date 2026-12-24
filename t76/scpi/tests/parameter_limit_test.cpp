@@ -1,7 +1,7 @@
 /**
  * @file parameter_limit_test.cpp
  * @brief Test to validate that the parameter count limit is enforced correctly.
- * @copyright Copyright (c) 2025 MTA, Inc.
+ * @copyright Copyright (c) 2025 Uncommon Devices Inc.
  * 
  */
 

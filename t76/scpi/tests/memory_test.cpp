@@ -1,7 +1,7 @@
 /**
  * @file memory_test.cpp
  * @brief Test memory management of the refactored CStringQueue
- * @copyright Copyright (c) 2025 MTA, Inc.
+ * @copyright Copyright (c) 2025 Uncommon Devices Inc.
  */
 
 #include <queue>

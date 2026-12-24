@@ -1,7 +1,7 @@
 /**
  * @file main.cpp
  * @brief Main application entry point file
- * @copyright Copyright (c) 2025 MTA, Inc.
+ * @copyright Copyright (c) 2025 Uncommon Devices Inc.
  * 
  */
 
@@ -29,7 +29,7 @@ void App::_onUSBTMCDataReceived(const std::vector<uint8_t> &data, bool transfer_
 }
 
 void App::_queryIDN(const std::vector<T76::SCPI::ParameterValue> &params) {
-    _usbInterface.sendUSBTMCBulkData("MTA Inc.,T76-Dev,0001,1.0");
+    _usbInterface.sendUSBTMCBulkData("Uncommon Devices Inc.,T76-Dev,0001,1.0");
 }
 
 void App::_resetInstrument(const std::vector<T76::SCPI::ParameterValue> &params) {

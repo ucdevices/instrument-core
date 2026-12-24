@@ -1,7 +1,7 @@
 /**
  * @file test_instantiations.hpp
  * @brief Explicit template instantiation declarations for test builds
- * @copyright Copyright (c) 2025 MTA, Inc.
+ * @copyright Copyright (c) 2025 Uncommon Devices Inc.
  * 
  * This file contains explicit template instantiation declarations to suppress
  * compiler warnings about undefined template variables. The actual definitions

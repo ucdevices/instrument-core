@@ -1,7 +1,7 @@
 /**
  * @file parameter.hpp
  * @brief SCPI Parameter Class
- * @copyright Copyright (c) 2025 MTA, Inc.
+ * @copyright Copyright (c) 2025 Uncommon Devices Inc.
  * 
  * SCPI parameters can be of type string, number, boolean, or enum.
  * The Parameter struct is used to represent these types so that

@@ -1,7 +1,7 @@
 /**
  * @file log.hpp
  * @brief Logging utilities for the DRPD firmware.
- * @copyright Copyright (c) 2025 MTA, Inc.
+ * @copyright Copyright (c) 2025 Uncommon Devices Inc.
  * 
  * This file provides a set of macros for logging messages at difference
  * levels of severity: Debug, Warning, Error, Critical.

@@ -1,7 +1,7 @@
 /**
  * @file buck.hpp
  * @brief Buck converter controller class header file
- * @copyright Copyright (c) 2025 MTA, Inc.
+ * @copyright Copyright (c) 2025 Uncommon Devices Inc.
  * 
  * This file contains the declaration of the BuckConverter class which implements
  * a PID-controlled buck converter with safety features and real-time control.

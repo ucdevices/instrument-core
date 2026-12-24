@@ -1,6 +1,6 @@
 /**
  * @file safety.hpp
- * @copyright Copyright (c) 2025 MTA, Inc.
+ * @copyright Copyright (c) 2025 Uncommon Devices Inc.
  * 
  * This file provides comprehensive fault handling for the RP2350 platform using FreeRTOS.
  * It catches all possible faults (asserts, FreeRTOS hooks, panics, allocation failures, etc.),

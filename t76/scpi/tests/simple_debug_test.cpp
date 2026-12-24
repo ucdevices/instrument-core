@@ -1,7 +1,7 @@
 /**
  * @file simple_debug_test.cpp
  * @brief Simple debug test to understand the parameter handling issue.
- * @copyright Copyright (c) 2025 MTA, Inc.
+ * @copyright Copyright (c) 2025 Uncommon Devices Inc.
  * 
  */
 

@@ -1,7 +1,7 @@
 /**
  * @file fixed_queue.hpp
  * @brief Fixed-size thread-safe queue implementation
- * @copyright Copyright (c) 2025 MTA, Inc.
+ * @copyright Copyright (c) 2025 Uncommon Devices Inc.
  * 
  * This file implements a fixed-size queue that can be used in a FreeRTOS environment.
  * The queue automatically discards the oldest element when a new element is added

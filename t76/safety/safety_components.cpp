@@ -1,6 +1,6 @@
 /**
  * @file safety_components.cpp
- * @copyright Copyright (c) 2025 MTA, Inc.
+ * @copyright Copyright (c) 2025 Uncommon Devices Inc.
  * 
  * Implementation of the SafeableComponent registry system for the RP2350 platform.
  * 

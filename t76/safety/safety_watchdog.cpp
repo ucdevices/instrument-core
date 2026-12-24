@@ -1,6 +1,6 @@
 /**
  * @file safety_watchdog.cpp
- * @copyright Copyright (c) 2025 MTA, Inc.
+ * @copyright Copyright (c) 2025 Uncommon Devices Inc.
  * 
  * Implementation of dual-core watchdog functionality for both Core 0 and Core 1 protection.
  * 

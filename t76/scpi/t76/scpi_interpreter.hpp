@@ -1,7 +1,7 @@
 /**
  * @file interpreter_base.hpp
  * @brief Based interpreter class for SCPI commands.
- * @copyright Copyright (c) 2025 MTA, Inc.
+ * @copyright Copyright (c) 2025 Uncommon Devices Inc.
  * 
  * This is the base class for the SCPI interpreter. It handles the parding of
  * SCPI commands and parameters, and provides a framework for command execution.

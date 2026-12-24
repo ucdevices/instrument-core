@@ -1,7 +1,7 @@
 /**
  * @file test_main.cpp
  * @brief Simple test program to verify SCPI interpreter functionality.
- * @copyright Copyright (c) 2025 MTA, Inc.
+ * @copyright Copyright (c) 2025 Uncommon Devices Inc.
  * 
  */
 

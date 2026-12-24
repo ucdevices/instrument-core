@@ -1,6 +1,6 @@
 /**
  * @file app.hpp
- * @copyright Copyright (c) 2025 MTA, Inc.
+ * @copyright Copyright (c) 2025 Uncommon Devices Inc.
  * 
  * Application Base Class - Framework for dual-core FreeRTOS applications
  * 

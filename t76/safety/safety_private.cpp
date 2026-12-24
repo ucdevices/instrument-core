@@ -1,6 +1,6 @@
 /**
  * @file safety_private.cpp
- * @copyright Copyright (c) 2025 MTA, Inc.
+ * @copyright Copyright (c) 2025 Uncommon Devices Inc.
  * 
  * Global variable definitions for the safety system.
  * 

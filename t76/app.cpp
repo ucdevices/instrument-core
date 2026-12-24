@@ -1,6 +1,6 @@
 /**
  * @file app.cpp
- * @copyright Copyright (c) 2025 MTA, Inc.
+ * @copyright Copyright (c) 2025 Uncommon Devices Inc.
  * 
  * Implementation of the Application Base Class framework for dual-core
  * FreeRTOS applications on RP2350.
